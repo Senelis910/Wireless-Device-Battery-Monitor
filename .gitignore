@@ -5,3 +5,6 @@
 /release/
 # Python caches made by the scripts.
 __pycache__/
+# Editor and system files.
+.vscode/
+Thumbs.db
